@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Request For Quotation"
+  },
+  "ui5AppDetails": {
+    "appId": "zmmrfqprt"
+  },
+  "navigation": {
+    "targetMappingId": "ZMM_RFQ_PRT_UI5R_TM",
+    "semanticObject": "zmm_rfq_prt",
+    "action": "Display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "ZMM_RFQ_PRT_UI5R_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Request For Quotation",
+        "icon": "sap-icon://request"
+      }
+    }
+  ]
+}

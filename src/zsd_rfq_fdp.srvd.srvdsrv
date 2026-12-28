@@ -1,0 +1,7 @@
+@EndUserText.label: 'Service Definition for RFQ PRINT'
+@ObjectModel.leadingEntity.name: 'ZI_RFQ_PRINT'
+define service ZSD_RFQ_FDP {
+  expose ZC_RFQ_PRINT;
+  expose ZI_RFQ_PRINT     as Header;
+  expose ZI_RFQ_PRINT_ITM as Items;
+}
